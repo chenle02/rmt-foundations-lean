@@ -205,9 +205,10 @@ Auburn University.
 Haoran Li — co-author of the research paper that motivated this library and proposer of the problem.
 
 Development used OpenAI Codex (gpt-6.1-sol) workers, with Anthropic Claude for
-orchestration and independent audits. Every result is kernel-checked and
-depends only on `propext`, `Classical.choice` and `Quot.sound`. Hypotheses and
-limitations are stated explicitly in the theorem statements.
+orchestration and independent audits, under Le Chen's direction. Every result
+is kernel-checked and depends only on `propext`, `Classical.choice` and
+`Quot.sound`. Hypotheses and limitations are stated explicitly in the theorem
+statements.
 
 Released under [Apache-2.0](LICENSE). See [NOTICE](NOTICE) for third-party
 attributions and the bundled [compact-spectral](compact-spectral-LICENSE) and
